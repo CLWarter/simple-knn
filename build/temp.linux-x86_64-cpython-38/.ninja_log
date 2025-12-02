@@ -1,0 +1,4 @@
+# ninja log v6
+1	11920	1764013312289606970	/home/CLWarter/2d-gaussian-splatting/submodules/simple-knn/build/temp.linux-x86_64-cpython-38/simple_knn.o	b7a98365b344fe4c
+1	19907	1764013312288606967	/home/CLWarter/2d-gaussian-splatting/submodules/simple-knn/build/temp.linux-x86_64-cpython-38/ext.o	4f02b0e5fe0920fd
+2	56276	1764013312290112297	/home/CLWarter/2d-gaussian-splatting/submodules/simple-knn/build/temp.linux-x86_64-cpython-38/spatial.o	fef7daeaba0d0b58

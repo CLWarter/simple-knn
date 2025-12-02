@@ -18,6 +18,22 @@ cxx_compiler_flags = []
 if os.name == 'nt':
     cxx_compiler_flags.append("/wd4624")
 
+extra_compile_args = {
+    "cxx": [
+        "/O2",
+        "/EHsc",
+        "/std:c++17",
+        "/D_ALLOW_COMPILER_AND_STL_VERSION_MISMATCH",
+    ],
+    "nvcc": [
+        "-O2",
+        "-std=c++17",
+        "-allow-unsupported-compiler",
+        "-Xcompiler", "/EHsc",
+        "-Xcompiler", "/D_ALLOW_COMPILER_AND_STL_VERSION_MISMATCH",
+    ],
+}
+
 setup(
     name="simple_knn",
     ext_modules=[
@@ -27,7 +43,8 @@ setup(
             "spatial.cu", 
             "simple_knn.cu",
             "ext.cpp"],
-            extra_compile_args={"nvcc": [], "cxx": cxx_compiler_flags})
+            extra_compile_args=extra_compile_args,
+            )
         ],
     cmdclass={
         'build_ext': BuildExtension

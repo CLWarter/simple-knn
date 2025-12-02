@@ -1,0 +1,5 @@
+# ninja log v6
+1	7649	7862092054533465	C:/Users/cwart/Projects/2d-gaussian-splatting/submodules/simple-knn/build/temp.win-amd64-cpython-38/Release/ext.obj	b76d5c69f4fb49c
+56	8825	7862097220847006	C:/Users/cwart/Projects/2d-gaussian-splatting/submodules/simple-knn/build/temp.win-amd64-cpython-38/Release/ext.obj	34d9fd976df673d0
+8827	19790	7862097308553271	C:/Users/cwart/Projects/2d-gaussian-splatting/submodules/simple-knn/build/temp.win-amd64-cpython-38/Release/simple_knn.obj	f5dab82f3510acfe
+19794	48771	7862097418222724	C:/Users/cwart/Projects/2d-gaussian-splatting/submodules/simple-knn/build/temp.win-amd64-cpython-38/Release/spatial.obj	4184f8a05edfec06
